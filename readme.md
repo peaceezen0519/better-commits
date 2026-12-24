@@ -1,3 +1,5 @@
+> **This is a copy of [better-commits](https://github.com/Everduin94/better-commits) by Erik Verduin.** Go there for updates, questions and issues.
+
 <h3 align="center">
 
 ![bc-gradient](https://github.com/Everduin94/better-commits/assets/14320878/2f94e6ea-a40f-4f3e-b0b2-5cc7d83a9a7d)
